@@ -1,0 +1,11 @@
+{
+  "id": "JDrawerTest",
+  "name": "Joker's Drawer test harness",
+  "author": ["TwistedDreamsxxx"],
+  "description": "Drives the game automatically. Sandbox only: never install this in a real Mods folder.",
+  "prefix": "jdtest",
+  "main_file": "main.lua",
+  "priority": 100000,
+  "version": "0.0.1",
+  "dependencies": ["JokersDrawer"]
+}
