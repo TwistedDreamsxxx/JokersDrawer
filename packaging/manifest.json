@@ -1,0 +1,10 @@
+{
+  "name": "JokersDrawer",
+  "version_number": "0.4.0",
+  "website_url": "https://github.com/TwistedDreamsxxx/JokersDrawer",
+  "description": "An expandable, page-by-page drawer for big Joker and consumable collections: drag, sort, hide, protect, sell and use. Alpha.",
+  "dependencies": [
+    "Thunderstore-lovely-0.10.0",
+    "Steamodded-Steamodded-26.1002.0"
+  ]
+}
