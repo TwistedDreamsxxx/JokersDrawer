@@ -101,7 +101,7 @@ Not tested:
 - Multiplayer
 ## Credits and license
 
-Made by TwistedDreamsxxx. Most of the code was written with an AI assistant (Claude) and tested in game. MIT license.
+Made by TwistedDreamsxxx. Most of the code, and the icon, were made with an AI assistant (Claude). The mod was tested in game. MIT license.
 
 Not affiliated with LocalThunk or Playstack.
 
